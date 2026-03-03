@@ -8,14 +8,10 @@ In this hands-on lab, Instructor-led session that shows how to build, operate, a
 
 
 ## Agenda
-* [Network Configuration (Non-VPC)](https://github.com/anapat44/NCI-Networking-Workshop/wiki/1.-Network-Configuration-(Non%E2%80%90VPC))
-* [Network Configuration (VPC)](https://github.com/anapat44/NCI-Networking-Workshop/wiki/2.-Network-Configuration-(VPC))
-* [Load Balance on VPC](https://github.com/anapat44/NCI-Networking-Workshop/wiki/3.-Load-Balancer-on-VPC)
-* [Flow Micro segmentation](https://github.com/anapat44/NCI-Networking-Workshop/wiki/4.-Flow-Micro-segmentation)
-* [Basic Security Policies](https://github.com/anapat44/NCI-Networking-Workshop/wiki/5.-Basic-Security-Policies)
-* [Application Security Policies](https://github.com/anapat44/NCI-Networking-Workshop/wiki/6.-Application-Security-Policies)
-* [Clone the Policy](https://github.com/anapat44/NCI-Networking-Workshop/wiki/7.-Clone-the-Policy)
-* [Verify the Policy](https://github.com/anapat44/NCI-Networking-Workshop/wiki/8.-Verify-the-Policy)
+* [Playbook](https://github.com/anapat44/NCM-Workshop/wiki/1.-Playbook)
+* [Build your Cloud with Self Service](https://github.com/anapat44/NCM-Workshop/wiki/2.-Build-your-Cloud-with-Self-Service)
+* [Operate your Cloud](https://github.com/anapat44/NCM-Workshop/wiki/3.-Operate-your-Cloud)
+* [NCM-Demo-(Optional)](https://github.com/anapat44/NCM-Workshop/wiki/4.-NCM-Demo-(Optional))
 
 
 ***
@@ -27,4 +23,4 @@ For more information about accessing the environment via VDI, VPN or sharing dat
 https://anapat44.github.io/nutanix-workshop/
 
 ***
-[Next](https://github.com/anapat44/NCI-Networking-Workshop/wiki/1.-Network-Configuration-(Non%E2%80%90VPC))
+[Next](https://github.com/anapat44/NCM-Workshop/wiki/1.-Playbook)
